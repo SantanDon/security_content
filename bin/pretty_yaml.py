@@ -1,3 +1,16 @@
+def pretty_yaml_detections(REPO_PATH, VERBOSE, content_part):
+	""
+	Parse data models from search
+
+	params:
+		REPO_PATH (str): The path to the repository.
+		VERBOSE (bool): Whether or not to print verbose output.
+		content_part (str): The part of the repository to process (e.g. 'detections', 'deployments', 'stories').
+
+	returns:
+		list: A list of manifest files that were processed.
+
+	""
 #!/bin/python
 from os import path, walk
 import sys
