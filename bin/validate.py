@@ -143,7 +143,7 @@ def validate_standard_fields(object, uuids):
     #         object['name'])
 
     invalidChars = set(string.punctuation.replace("-", ""))
-    if any(char in invalidChars for char in object['name']):
+    if any(char in invalidChars):validChars for char in object['name']):
         errors.append('ERROR: No special characters allowed in name for object: %s' % object['name'])
 
     try:
