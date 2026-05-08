@@ -136,7 +136,7 @@ def get_mitre_enrichment_new(attack, mitre_attack_id):
             return mitre_attack
     return []
 
-def generate_doc_stories(REPO_PATH, OUTPUT_DIR, TEMPLATE_PATH, attack, sorted_detections, messages, VERBOSE):
+def generate_documentation_stories(REPO_PATH, OUTPUT_DIR, TEMPLATE_PATH, attack, sorted_detections, messages, VERBOSE):
 
     stories = load_objects(REPO_PATH, 'stories')
     sorted_stories = sorted(stories, key=lambda i: i['name'])
