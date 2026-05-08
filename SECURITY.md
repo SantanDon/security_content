@@ -18,7 +18,7 @@ receiving such patches depend on the CVSS v3.0 Rating:
 
 | Version | Supported          |
 | ------- | ------------------ |
-| [latest](https://github.com/splunk/security_content/releases/latest)  | :white_check_mark: |
+| [latest](https://github.com/splunk/security_content/releases/latest)  | :white_check_mark: | Please report (suspected) security vulnerabilities to **[research@splunk.com](mailto:research@splunk.com)**. You will receive a response from us within 48 hours.
 
 
 ## Reporting a Vulnerability
