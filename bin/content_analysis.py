@@ -45,7 +45,7 @@ def load_content(old_project):
 
 
 def add_required_field(detections, new_project):
-    #for detection in detections:
+    #for detect in detections:
     matches = re.findall(r'(?<key>[^\s]*)=', detections[0])
     for match in matches:
         print(match)
