@@ -142,7 +142,7 @@ def validate_standard_fields(object, uuids):
     #         "ERROR: name has trailing spaces: '%s'" %
     #         object['name'])
 
-    invalidChars = set(string.punctuation.replace("-", ""))
+    invalid_chars = set(string.punctuation.replace("-", ""))
     if any(char in invalidChars for char in object['name']):
         errors.append('ERROR: No special characters allowed in name for object: %s' % object['name'])
 
