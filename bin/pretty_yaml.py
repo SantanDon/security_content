@@ -40,7 +40,7 @@ def pretty_yaml_detections(REPO_PATH, VERBOSE, content_part):
         pretty_yaml['date'] = object['date']
         pretty_yaml['author'] = object['author']
         pretty_yaml['type'] = object['type']
-        pretty_yaml['datamodel'] = object['datamodel']
+        pretty_yaml['data_model'] = object['datamodel']
         pretty_yaml['description'] = object['description']
         pretty_yaml['search'] = object['search']
         if 'how_to_implement' in object:
