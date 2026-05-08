@@ -104,6 +104,7 @@ def get_cve_enrichment_new(cve_id):
     return cve_enriched
 
 def get_all_techniques(projects_path):
+
     path_cti = path.join(projects_path,'cti/enterprise-attack')
     fs = FileSystemSource(path_cti)
     all_techniques = get_techniques(fs)
