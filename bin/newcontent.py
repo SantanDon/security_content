@@ -178,7 +178,7 @@ def detection_wizard(security_content_path,type,TEMPLATE_PATH):
         {
             # get provider
             'type': 'list',
-            'message': 'security_domain for detection',
+            'message': 'security_domain for detection'',
             'name': 'security_domain',
             'choices': [
                 {
