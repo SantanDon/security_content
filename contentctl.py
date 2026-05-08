@@ -38,7 +38,8 @@ starting program loaded for TIE Fighter...
      | |                                          | |
      | |                                          | |
      | |                                          | |
-     l_i                                          l_j -Row
+             l_i                                          l_j -Row
+    
 
     """.format(VERSION))
 
