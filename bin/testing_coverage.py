@@ -35,6 +35,7 @@ def main(args):
 
 def populate_coverage(types):
     global total_tested, total_untested
+    global total_tested, total_untested
     # Find all tested
     for root, _, files in os.walk(get_path("../tests")):
         for test in files:
