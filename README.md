@@ -44,7 +44,7 @@ curl -s https://content.splunkresearch.com | jq
 
 # Usage 🧰
 ### contentctl.py 
-The Content Control tool allows you to manipulate Splunk Security Content via the following actions: 
+The Content Control tool allows you to manipulate Splunk Security Content via the following actions:
 
 1. **new** - Creates new content (detection, story, baseline)
 2. **validate** - Validates written content
