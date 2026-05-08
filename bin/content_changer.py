@@ -100,7 +100,7 @@ def call_splunk_parser_api(detection):
 
 
 def parse_commands(api_response):
-    tmp_parsed_fields = {}
+    parsed_fields = {}
 
     last_stat_command = ''
     rename_command_after_stats_arr = []
