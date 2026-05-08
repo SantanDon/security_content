@@ -18,7 +18,7 @@ def macro_gen(STRONTIC_PATH, REPO_PATH, VERBOSE):
         if 'meta_original_filename' in values:
             # make macro object
             macro['definition'] = 'Processes.process_name=' + process_object.split("-")[0] + ' OR Processes.original_file_name=' + values['meta_original_filename']
-            macro['description'] = "matches the process with its original file name, data for this macro came from: https://strontic.github.io/"
+            macro['description'] = "matches the process with its original file name, data for this macro came from: https://github.com/Strontic/security_content/"
             macro['name'] = process_object.split("-")[0].lower().replace(".", "_")
             macros.append(macro)
 
