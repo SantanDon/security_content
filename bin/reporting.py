@@ -43,7 +43,7 @@ def main(args):
 
     detections_all = detections.copy()
 
-    #lets exclude all deprecated detections from our reporting and experimental
+    #lets exclude all deprecated detections from our reporting
     # detections_all.extend(load_objects("detections/deprecated/*.yml", REPO_PATH))
     # detections_all.extend(load_objects("detections/experimental/*/*.yml", REPO_PATH))
     count_detections_all = len(detections_all)
