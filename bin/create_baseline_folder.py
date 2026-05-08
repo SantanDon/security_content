@@ -16,7 +16,7 @@ def load_objects(file_path, REPO_PATH):
 
 
 def load_file(file_path):
-    with open(file_path, 'r', encoding="utf-8") as stream:
+    with open(file_path, 'r', encoding='utf-8'):"utf-8") as stream:
         try:
             file = list(yaml.safe_load_all(stream))[0]
         except yaml.YAMLError as exc:
