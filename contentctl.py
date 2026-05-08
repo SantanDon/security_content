@@ -53,7 +53,7 @@ starting program loaded for TIE Fighter...
     return str(security_content_path)
 
 
-def new(args):
+def create(args):
     security_content_path = init(args)
     print("contentctl is creating a new {0}".format(args.type))
     content.new(security_content_path, args.verbose, args.type, args.example_only)
