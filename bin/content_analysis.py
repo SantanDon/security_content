@@ -55,7 +55,7 @@ def main(new_project, old_project, change):
 
     detections, stories, macros, lookups, baselines, responses, response_tasks, deployments = load_content(old_project)
 
-    if change == "add_required_field":
+    if change == "add_required_field" or change == "usage":
         add_required_field(detections, new_project)
 
 
