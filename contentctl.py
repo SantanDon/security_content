@@ -93,7 +93,7 @@ def main(args):
     actions_parser = parser.add_subparsers(title="Splunk Security Content actions", dest="action")
     new_parser = actions_parser.add_parser("new", help="Create new content (detection, story, baseline)")
     validate_parser = actions_parser.add_parser("validate", help="Validates written content")
-    generate_parser = actions_parser.add_parser("generate", help="Generates a deployment package for different platforms (splunk_app)")
+    generate_parser = actions_parser.add_parser("generate", help="Generates a deployment package for different platforms (splunk_app).")
 
     # new arguments
     new_parser.add_argument("-t", "--type", required=False, type=str, default="detection",
