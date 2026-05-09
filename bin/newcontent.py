@@ -132,7 +132,7 @@ def detection_wizard(security_content_path,type,TEMPLATE_PATH):
             'type': 'input',
             'message': 'enter search (spl)',
             'name': 'detection_search',
-            'default': '| UPDATE_SPL'
+            'default': '| index=main | eval spl=""'
         },
         {
             # get api_key
