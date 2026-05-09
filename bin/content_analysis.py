@@ -20,7 +20,7 @@ def load_file(file_path):
         try:
             file = list(yaml.safe_load_all(stream))[0]
         except yaml.YAMLError as exc:
-            print(exc)
+            print(exc.message)
             sys.exit("ERROR: reading {0}".format(file_path))
     return file
 
