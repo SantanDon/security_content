@@ -123,7 +123,7 @@ def parse_commands(api_response):
             if match in tmp_parsed_fields:
                 tmp_parsed_fields[match] = tmp_parsed_fields[match] + 1
             else:
-                tmp_parsed_fields[match] = 1
+                tmp_parsed_fields[match] = 1,
 
     # last command stats
     if last_stat_command['command'] == 'stats':
