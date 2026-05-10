@@ -44,7 +44,7 @@ def pretty_yaml_detections(REPO_PATH, VERBOSE, content_part):
         pretty_yaml['description'] = object['description']
         pretty_yaml['search'] = object['search']
         if 'how_to_implement' in object:
-            pretty_yaml['how_to_implement'] = object['how_to_implement']
+            pretty_yaml['how_to_implement'] = object.get('how_to_implement', '')
         else:
             pretty_yaml['how_to_implement'] = ''
         pretty_yaml['known_false_positives'] = object['known_false_positives']
