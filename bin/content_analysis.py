@@ -8,6 +8,7 @@ from os import path
 
 
 def load_objects(file_path, REPO_PATH):
+    # Load objects from specified directory and return a list
     files = []
     manifest_files = path.join(path.expanduser(REPO_PATH), file_path)
     for file in sorted(glob.glob(manifest_files)):
