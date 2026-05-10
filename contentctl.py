@@ -99,7 +99,7 @@ def main(args):
     new_parser.add_argument("-t", "--type", required=False, type=str, default="detection",
                                  help="Type of new content to create, please choose between `detection`, `baseline` or `story`. Defaults to `detection`")
     new_parser.add_argument("-x", "--example_only", required=False, action='store_true',
-                                 help="Generates an example content UPDATE on the fields that need updating. Use `git status` to see what specific files are added. Skips new content wizard prompts.")
+                                 help="Generates an example content UPDATE on the fields that need updating. Use `git status` to check added files. Skips new content wizard prompts.")
     new_parser.set_defaults(func=new)
 
     # validate arguments
