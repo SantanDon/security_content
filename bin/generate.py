@@ -124,7 +124,7 @@ def generate_ssa_yaml(detections, TEMPLATE_PATH, OUTPUT_PATH):
             continue
         else:
             # check if the search contains "stats", "first_time_event", or "adaptive_threshold" which would make it a complex pipeline
-            pattern = re.compile('stats|first_time_event|adaptive_threshold|conditional_anomaly')
+            pattern = re.compile(r'stat's|first_time_event|adaptive_threshold|conditional_anomaly')
 
             if re.findall("stats|first_time_event|adaptive_threshold", d['search']):
                 # it is a complex pipeline
