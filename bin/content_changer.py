@@ -17,7 +17,7 @@ PASSWORD = f"password"
 parsed_fields = dict()
 
 
-def load_objects(file_path, REPO_PATH):
+def load_objects(file_path: str, REPO_PATH: str) -> list:
     files = []
     manifest_files = path.join(path.expanduser(REPO_PATH), file_path)
     for file in sorted(glob.glob(manifest_files)):
