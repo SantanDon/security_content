@@ -179,7 +179,8 @@ def detection_wizard(security_content_path,type,TEMPLATE_PATH):
             # get provider
             'type': 'list',
             'message': 'security_domain for detection',
-            'name': 'security_domain',
+                        'name': 'module_security_domain',  # Clarify this is for the module's security domain
+
             'choices': [
                 {
                     'name': 'access'
