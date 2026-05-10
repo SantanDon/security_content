@@ -1,4 +1,8 @@
-#!/bin/python
+def parse_data_models_from_search(search: str) -> Union[str, bool]:
+
+def pretty_yaml_detections(REPO_PATH: str, VERBOSE: bool, content_part: str):
+	manifest_files = []
+	types = [#!/bin/python
 from os import path, walk
 import sys
 import argparse
