@@ -21,7 +21,7 @@ def main(argv):
     # parse input variables
     parser = argparse.ArgumentParser(description='Detection Coverage')
     parser.add_argument('-p', '--projects_path', default='.', action='store', metavar='N', help='folder containing the projects Mitre Cyber Threat Intelligence Repository, Security Content and Sigma')
-    parser.add_argument('-o', '--output', default='output', action='store', help='result output directory, defaults to output')
+    parser.add_argument('-o', '--output', default=cmdargs.output, action='store', help='result output directory')
     cmdargs = parser.parse_args()
 
     print("get all techniques")
