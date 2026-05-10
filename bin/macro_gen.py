@@ -46,7 +46,7 @@ def main(args):
 
     parser.add_argument("-s", "--strontic_json", required=True, help="path to strontic json")
     parser.add_argument("-p", "--path", required=True, help="path to security_content repo")
-    parser.add_argument("-v", "--verbose", required=False, default=False, action='store_true', help="prints verbose output")
+    parser.add_argument("-v", "--verbose", required=False, default=False, action='store_true', help="prints verbose output (set to True for detailed logging)")
 
     # parse them
     args = parser.parse_args()
