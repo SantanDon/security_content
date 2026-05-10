@@ -101,6 +101,7 @@ def call_splunk_parser_api(detection):
 
 def parse_commands(api_response):
     tmp_parsed_fields = {}
+# This dictionary keeps track of the number of occurrences of each field in the parsed output.
 
     last_stat_command = ''
     rename_command_after_stats_arr = []
