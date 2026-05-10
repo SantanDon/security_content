@@ -21,7 +21,7 @@ def load_file(file_path):
             file = list(yaml.safe_load_all(stream))[0]
         except yaml.YAMLError as exc:
             print(exc)
-            sys.exit("ERROR: reading {0}".format(file_path))
+            sys.exit(1, "ERROR: reading {0}".format(file_path))
     return file
 
 
