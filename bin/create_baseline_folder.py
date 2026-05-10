@@ -31,7 +31,7 @@ def main(args):
     # process all detections
     REPO_PATH = os.path.join(os.path.dirname(__file__), '../')
     detections = []
-    detections = load_objects("detections/application/*.yml", REPO_PATH)
+    detectors = load_objects("detections/application/*.yml", REPO_PATH)
     detections.extend(load_objects("detections/cloud/*.yml", REPO_PATH))
     detections.extend(load_objects("detections/endpoint/*.yml", REPO_PATH))
     detections.extend(load_objects("detections/network/*.yml", REPO_PATH))
