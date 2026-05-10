@@ -16,7 +16,10 @@ def load_objects(file_path, REPO_PATH):
 
 
 def load_file(file_path):
-    with open(file_path, 'r', encoding="utf-8") as stream:
+    if path.getsize(file_path) == 0:
+	print(f'File {file_path} is empty and will not be loaded.')
+else:
+	with open(file_path, 'r', encoding="utf-8") as stream:
         try:
             file = list(yaml.safe_load_all(stream))[0]
         except yaml.YAMLError as exc:
