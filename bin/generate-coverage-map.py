@@ -155,7 +155,7 @@ def generate_navigator_layer(matched_techniques, max_count, output):
 
     layer_json["legendItems"] = [
         {
-            "label": "NO available detections",
+            "label": "No available detections",
             "color": "#ffffff"
         },
 		{
