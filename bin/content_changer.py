@@ -117,7 +117,7 @@ def parse_commands(api_response):
         return
         
     # last command table
-    if last_stat_command['command'] == 'table':
+    if last_stat_command['command'] == 'stats':
         matches = re.findall(r'([0-9a-zA-Z_]+)', last_stat_command['rawargs'])
         for match in matches:
             if match in tmp_parsed_fields:
